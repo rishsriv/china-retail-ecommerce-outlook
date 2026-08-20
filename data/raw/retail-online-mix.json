@@ -1,0 +1,270 @@
+{
+  "columns": [
+    "period",
+    "food_old_ytd_yoy_pct",
+    "clothing_old_ytd_yoy_pct",
+    "daily_old_ytd_yoy_pct",
+    "food_new_ytd_yoy_pct",
+    "clothing_new_ytd_yoy_pct",
+    "daily_new_ytd_yoy_pct"
+  ],
+  "transformed_query": "/* retail_online_mix_v4 */\nSELECT dp.time::date AS period,\n MAX(CASE WHEN dp.series_id='bc19c3bc3cea48149a2f380668273b23' THEN dp.value END) AS food_old_ytd_yoy_pct,\n MAX(CASE WHEN dp.series_id='6eff639f6a8f480398065877dad1bf2c' THEN dp.value END) AS clothing_old_ytd_yoy_pct,\n MAX(CASE WHEN dp.series_id='20fd83b8c9b74d898171c47a9272691a' THEN dp.value END) AS daily_old_ytd_yoy_pct,\n MAX(CASE WHEN dp.series_id='389bd4ef295b44f3b954dcffe03cdef0' THEN dp.value END) AS food_new_ytd_yoy_pct,\n MAX(CASE WHEN dp.series_id='17bafe19eec94c359a921020c4f6e16e' THEN dp.value END) AS clothing_new_ytd_yoy_pct,\n MAX(CASE WHEN dp.series_id='7c521354bed84ec8b05e3ea0bcfa180f' THEN dp.value END) AS daily_new_ytd_yoy_pct\nFROM data_points dp\nWHERE dp.series_id IN (\n 'bc19c3bc3cea48149a2f380668273b23','6eff639f6a8f480398065877dad1bf2c',\n '20fd83b8c9b74d898171c47a9272691a','389bd4ef295b44f3b954dcffe03cdef0',\n '17bafe19eec94c359a921020c4f6e16e','7c521354bed84ec8b05e3ea0bcfa180f'\n)\nAND dp.time >= DATE '2024-06-01'\nGROUP BY dp.time\nORDER BY dp.time",
+  "schema_name": "china",
+  "exclude_from_data_panel": false,
+  "results": [
+    [
+      "2024-06-01",
+      17.8,
+      7,
+      7.8,
+      null,
+      null,
+      null
+    ],
+    [
+      "2024-07-01",
+      19.7,
+      6.3,
+      7.5,
+      null,
+      null,
+      null
+    ],
+    [
+      "2024-08-01",
+      19.1,
+      5,
+      7,
+      null,
+      null,
+      null
+    ],
+    [
+      "2024-09-01",
+      17.8,
+      4.1,
+      7.2,
+      null,
+      null,
+      null
+    ],
+    [
+      "2024-10-01",
+      17.7,
+      4.7,
+      7.7,
+      null,
+      null,
+      null
+    ],
+    [
+      "2024-11-01",
+      16.2,
+      2.8,
+      6.3,
+      null,
+      null,
+      null
+    ],
+    [
+      "2024-12-01",
+      16,
+      1.5,
+      6.3,
+      null,
+      null,
+      null
+    ],
+    [
+      "2025-02-01",
+      10.8,
+      -0.6,
+      5.4,
+      null,
+      null,
+      null
+    ],
+    [
+      "2025-03-01",
+      14,
+      -0.1,
+      5.6,
+      null,
+      null,
+      null
+    ],
+    [
+      "2025-04-01",
+      14.6,
+      0.5,
+      5.5,
+      null,
+      null,
+      null
+    ],
+    [
+      "2025-05-01",
+      14.5,
+      1.2,
+      6.1,
+      null,
+      null,
+      null
+    ],
+    [
+      "2025-06-01",
+      15.7,
+      1.4,
+      5.3,
+      null,
+      null,
+      null
+    ],
+    [
+      "2025-07-01",
+      14.7,
+      1.7,
+      5.8,
+      null,
+      null,
+      null
+    ],
+    [
+      "2025-08-01",
+      15,
+      2.4,
+      5.7,
+      null,
+      null,
+      null
+    ],
+    [
+      "2025-09-01",
+      15.1,
+      2.8,
+      5.7,
+      null,
+      null,
+      null
+    ],
+    [
+      "2025-10-01",
+      15.1,
+      3.6,
+      5.1,
+      null,
+      null,
+      null
+    ],
+    [
+      "2025-11-01",
+      14.9,
+      3.5,
+      4.4,
+      null,
+      null,
+      null
+    ],
+    [
+      "2025-12-01",
+      14.5,
+      1.9,
+      4.1,
+      null,
+      null,
+      null
+    ],
+    [
+      "2026-02-01",
+      null,
+      null,
+      null,
+      20.7,
+      18,
+      4.7
+    ],
+    [
+      "2026-03-01",
+      null,
+      null,
+      null,
+      17.2,
+      11.6,
+      3.6
+    ],
+    [
+      "2026-04-01",
+      null,
+      null,
+      null,
+      15.6,
+      6.8,
+      2.6
+    ],
+    [
+      "2026-05-01",
+      null,
+      null,
+      null,
+      15.5,
+      7.2,
+      1.6
+    ],
+    [
+      "2026-06-01",
+      null,
+      null,
+      null,
+      16.8,
+      6.2,
+      1.3
+    ]
+  ],
+  "row_count": 23,
+  "constituent_series_count": 6,
+  "constituent_series": [
+    {
+      "series_id": "bc19c3bc3cea48149a2f380668273b23",
+      "title": "Domestic Trade - Online Retail Sales - Online Retail Sales of Food, Accumulated Growth Rate",
+      "units": "%",
+      "dataset_code": "nbs",
+      "schema_name": "china"
+    },
+    {
+      "series_id": "6eff639f6a8f480398065877dad1bf2c",
+      "title": "Domestic Trade - Online Retail Sales - Online Retail Sales of Clothing, Accumulated Growth Rate",
+      "units": "%",
+      "dataset_code": "nbs",
+      "schema_name": "china"
+    },
+    {
+      "series_id": "20fd83b8c9b74d898171c47a9272691a",
+      "title": "Domestic Trade - Online Retail Sales - Online Retail Sales of Necessities, Accumulated Growth Rate",
+      "units": "%",
+      "dataset_code": "nbs",
+      "schema_name": "china"
+    },
+    {
+      "series_id": "389bd4ef295b44f3b954dcffe03cdef0",
+      "title": "Domestic Trade - Online retail sales of goods and services - Of which: Food,Accumulated Growth Rate",
+      "units": "%",
+      "dataset_code": "nbs",
+      "schema_name": "china"
+    },
+    {
+      "series_id": "17bafe19eec94c359a921020c4f6e16e",
+      "title": "Domestic Trade - Online retail sales of goods and services - Clothing, Accumulated Growth Rate",
+      "units": "%",
+      "dataset_code": "nbs",
+      "schema_name": "china"
+    },
+    {
+      "series_id": "7c521354bed84ec8b05e3ea0bcfa180f",
+      "title": "Domestic Trade - Online retail sales of goods and services - Articles for Daily Use，Accumulated Growth Rate",
+      "units": "%",
+      "dataset_code": "nbs",
+      "schema_name": "china"
+    }
+  ],
+  "truncated": false
+}

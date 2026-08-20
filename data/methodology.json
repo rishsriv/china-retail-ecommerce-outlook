@@ -1,0 +1,141 @@
+{
+  "report": {
+    "title": "China's Consumer Split: Retail & E-commerce Outlook",
+    "updated": "2026-08-21",
+    "latest_observation": "2026-07-31",
+    "factiq_warehouse_cutoff": "2026-06-30",
+    "assessment": "Close to a trough in headline year-on-year retail growth, but not at a durable bottom in household demand or earnings-sensitive retail. Platform margins are likely to bottom before consumer demand."
+  },
+  "factiq": {
+    "schema": "china",
+    "dataset_code": "nbs",
+    "catalog_series_count": 55821,
+    "unit_warning": "NBS level series are stored in 100 million yuan. Some SQL aliases retained '_bn_cny' during extraction; divide stored values by 10 for CNY billions or by 10000 for CNY trillions.",
+    "raw_outputs": [
+      "raw/retail-core-monthly.json",
+      "raw/retail-online-totals.json",
+      "raw/retail-online-mix.json",
+      "raw/retail-category-available.json",
+      "raw/retail-annual-total.json",
+      "raw/macro-imf-growth-inflation.json",
+      "raw/macro-nbs-household-annual.json",
+      "raw/macro-nbs-quarterly-household-gdp.json",
+      "raw/macro-nbs-prices-2024-2025.json",
+      "raw/macro-nbs-prices-2026.json",
+      "raw/macro-nbs-unemployment.json",
+      "raw/macro-nbs-property-fai.json"
+    ]
+  },
+  "series": {
+    "core_retail": [
+      { "id": "1142a3a03e9045959e606a21822641ac", "description": "Total retail, current-period level" },
+      { "id": "aaac57d54d2e465d91bc9f3ea1a8618e", "description": "Total retail, monthly YoY" },
+      { "id": "260a1794443b43dd93a59928b12f38af", "description": "Total retail, accumulated level" },
+      { "id": "e3ca151b53d347b78d1e179e5ebf1d33", "description": "Total retail, accumulated YoY" },
+      { "id": "2d3e611af5214aa480b8a0a4f2c1785d", "description": "Goods retail, current-period level" },
+      { "id": "d76706323b3743da8b198c7f7d8c6a1c", "description": "Goods retail, monthly YoY" },
+      { "id": "29b800dd9efc4f499be46fd3d17f4238", "description": "Goods retail, accumulated level" },
+      { "id": "f005ff68fbd24acebe28820c86857b78", "description": "Goods retail, accumulated YoY" },
+      { "id": "446765807521445c8bbe7b7526501dc8", "description": "Catering, current-period level" },
+      { "id": "476cfe584e9849c2a2bac63a2fe1dd49", "description": "Catering, monthly YoY" },
+      { "id": "9172bc0eeb3246ebb803dfe803e23602", "description": "Catering, accumulated level" },
+      { "id": "7a6941829f2b47dfa6ba6d8190d753db", "description": "Catering, accumulated YoY" },
+      { "id": "b4689b643a27430b9673a192210138d0", "description": "Service retail, accumulated YoY" },
+      { "id": "008350880eb14928acc53fe20b295415", "description": "Revised annual total retail level" }
+    ],
+    "online_through_2025": [
+      { "id": "069baced432b4e1787ad1da50c11e9fc", "description": "Online retail total, accumulated level" },
+      { "id": "96d4169857b8478582aa74aa2db0a675", "description": "Online retail total, accumulated YoY" },
+      { "id": "05fbe85e09c842098509c6b29481ab0c", "description": "Online physical goods, accumulated level" },
+      { "id": "f12bf45bdfbb47b18147406246c787a7", "description": "Online physical goods, accumulated YoY" },
+      { "id": "bc19c3bc3cea48149a2f380668273b23", "description": "Online food, accumulated YoY" },
+      { "id": "6eff639f6a8f480398065877dad1bf2c", "description": "Online clothing, accumulated YoY" },
+      { "id": "20fd83b8c9b74d898171c47a9272691a", "description": "Online daily-use goods, accumulated YoY" }
+    ],
+    "online_from_2026": [
+      { "id": "c7ac997262924badbde80e61623defde", "description": "Online goods and services, accumulated level" },
+      { "id": "cc2fa77a5bb64f8da3d63688aa0e2d1b", "description": "Online goods and services, accumulated YoY" },
+      { "id": "000aa31f692c4f1796dc4cbcefa6133d", "description": "Online goods, accumulated level" },
+      { "id": "ad9696b7ff4a49bbb9e0b40374e74ae7", "description": "Online goods, accumulated YoY" },
+      { "id": "586d83aad1504aa7a9bafba1680f567b", "description": "Online services, accumulated level" },
+      { "id": "476a15e1f8254225a9b47ebfb187c0d9", "description": "Online services, accumulated YoY" },
+      { "id": "389bd4ef295b44f3b954dcffe03cdef0", "description": "Online food, accumulated YoY" },
+      { "id": "17bafe19eec94c359a921020c4f6e16e", "description": "Online clothing, accumulated YoY" },
+      { "id": "7c521354bed84ec8b05e3ea0bcfa180f", "description": "Online daily-use goods, accumulated YoY" }
+    ],
+    "selected_categories": [
+      { "id": "e0afb8c30c1146b293d6a12ef6a0aa81", "description": "Communication equipment, monthly YoY" },
+      { "id": "6ace326ad4404ef1a5b6adde613c6230", "description": "Communication equipment, accumulated YoY" },
+      { "id": "6c867686326447c1ab5b064cb4f086ce", "description": "Furniture, monthly YoY" },
+      { "id": "22142d3017ce46a988bfb9586e95e059", "description": "Furniture, accumulated YoY" },
+      { "id": "cdda957f3d5b49eaaeda629bd1f46d11", "description": "Building materials, monthly YoY" },
+      { "id": "4448ffb4fa0f44ff881d260ab74c5ab1", "description": "Building materials, accumulated YoY" }
+    ],
+    "macro_decisive": [
+      { "id": "53180dfb9c14411ba4b762307c85920c", "description": "CPI, monthly YoY, 2026 classification" },
+      { "id": "71be3d43d2fb44188199840272463ae0", "description": "Core CPI, monthly YoY, 2026 classification" },
+      { "id": "c87191b714554e9eba8c2c062abfabb4", "description": "Services CPI, monthly YoY, 2026 classification" },
+      { "id": "06bb16735fc4416ca91c5f0efa476eef", "description": "PPI, monthly YoY, 2026 classification" },
+      { "id": "205e08cba8c2409980db58c98da91b6f", "description": "Real-estate investment, accumulated YoY" },
+      { "id": "206c52536182472aae8e01b52aaeb201", "description": "Residential sales area, accumulated YoY" },
+      { "id": "2de1944906984790bc41d58d7c0cb885", "description": "Residential sales value, accumulated YoY" },
+      { "id": "9dd8b489a2734afc9e0fdaa53cc25755", "description": "Residential starts area, accumulated YoY" },
+      { "id": "7e570cf8071c4734a7d78d9f0a70fbe1", "description": "Total fixed-asset investment, accumulated YoY" },
+      { "id": "287f55a9520d43a9b3e045860a49fedd", "description": "Private fixed-asset investment, accumulated YoY" },
+      { "id": "d7bb54b26ecd414da3220fd085d5fab8", "description": "State-controlled fixed-asset investment, accumulated YoY" }
+    ]
+  },
+  "derived_calculations": [
+    {
+      "name": "Online-goods share of retail, Jan-Jul 2026",
+      "formula": "73965 / 287744 * 100",
+      "result_pct": 25.7051,
+      "display": "25.7%"
+    },
+    {
+      "name": "H1 2025 household spending propensity",
+      "formula": "14309 / 21840 * 100",
+      "result_pct": 65.5174,
+      "display": "65.5%"
+    },
+    {
+      "name": "H1 2026 household spending propensity",
+      "formula": "14836 / 22981 * 100",
+      "result_pct": 64.5577,
+      "display": "64.6%"
+    },
+    {
+      "name": "Change in household spending propensity",
+      "formula": "64.5577 - 65.5174",
+      "result_percentage_points": -0.9597,
+      "display": "-1.0 pp"
+    },
+    {
+      "name": "Compounded seasonally adjusted retail change, Apr-Jul 2026",
+      "formula": "(0.9973 * 0.9985 * 1.0035 * 1.0006 - 1) * 100",
+      "result_pct": -0.0111,
+      "display": "approximately flat"
+    }
+  ],
+  "comparability_notes": [
+    "The broader online aggregate changed in January 2026. Online goods is the cleanest bridge: NBS says the renamed series retains the former physical-goods definition and coverage.",
+    "NBS updates online-platform coverage annually and calculates growth on matched prior-year coverage. Published levels across vintages may not be comparable.",
+    "Retail and category growth rates are nominal unless explicitly labeled real.",
+    "Alibaba, JD, PDD and Meituan use different revenue definitions and reporting periods; platform metrics are directional and should not be added together.",
+    "FactIQ data for the selected NBS series ended in June 2026 when accessed. July 2026 values were taken from, and cross-checked against, the official NBS release.",
+    "NBS changed price-classification series IDs in 2026, so price history is stitched across two sets of identifiers.",
+    "Property and fixed-investment series are cumulative year-to-date rates, not standalone monthly growth.",
+    "FactIQ earnings-call coverage did not yet include Alibaba's August 20, 2026 release; latest company figures use primary filings."
+  ],
+  "primary_sources": [
+    "https://www.stats.gov.cn/english/PressRelease/202608/t20260817_1965057.html",
+    "https://www.stats.gov.cn/sj/zxfbhjd/202608/t20260817_1965052.html",
+    "https://www.stats.gov.cn/english/PressRelease/202607/t20260717_1964154.html",
+    "https://www.stats.gov.cn/english/PressRelease/202607/t20260717_1964160.html",
+    "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026081414193264304/index.html",
+    "https://data.alibabagroup.com/ecms-files/1532295521/fa5d65fc-9b3e-4e82-a8fc-4ce1c3e2c407/Alibaba%20Group%20Announces%20June%20Quarter%202026%20Results.pdf",
+    "https://ir.jd.com/news-releases/news-release-details/jdcom-announces-second-quarter-and-interim-2026-results",
+    "https://investor.pddholdings.com/news-releases/news-release-details/pdd-holdings-announces-first-quarter-2026-unaudited-financial/",
+    "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0601/2026060101346.pdf"
+  ]
+}

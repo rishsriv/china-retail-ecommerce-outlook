@@ -1,0 +1,67 @@
+{
+  "columns": [
+    "year",
+    "total_retail_bn_cny",
+    "series_id",
+    "series_title"
+  ],
+  "transformed_query": "/* retail_annual_total_v1 */ SELECT CAST(dp.time AS DATE) AS year, dp.value AS total_retail_bn_cny, dp.series_id FROM data_points AS dp WHERE dp.series_id = '008350880eb14928acc53fe20b295415' AND dp.time >= CAST('2019-01-01' AS DATE) ORDER BY dp.time",
+  "schema_name": "china",
+  "exclude_from_data_panel": false,
+  "results": [
+    [
+      "2019-01-01",
+      407253.3,
+      "008350880eb14928acc53fe20b295415",
+      "Total Annual Retail Sales of Consumer Goods in 100 Million Yuan"
+    ],
+    [
+      "2020-01-01",
+      390514.3,
+      "008350880eb14928acc53fe20b295415",
+      "Total Annual Retail Sales of Consumer Goods in 100 Million Yuan"
+    ],
+    [
+      "2021-01-01",
+      438351.9,
+      "008350880eb14928acc53fe20b295415",
+      "Total Annual Retail Sales of Consumer Goods in 100 Million Yuan"
+    ],
+    [
+      "2022-01-01",
+      436448.7,
+      "008350880eb14928acc53fe20b295415",
+      "Total Annual Retail Sales of Consumer Goods in 100 Million Yuan"
+    ],
+    [
+      "2023-01-01",
+      467098,
+      "008350880eb14928acc53fe20b295415",
+      "Total Annual Retail Sales of Consumer Goods in 100 Million Yuan"
+    ],
+    [
+      "2024-01-01",
+      483344.7,
+      "008350880eb14928acc53fe20b295415",
+      "Total Annual Retail Sales of Consumer Goods in 100 Million Yuan"
+    ],
+    [
+      "2025-01-01",
+      501202,
+      "008350880eb14928acc53fe20b295415",
+      "Total Annual Retail Sales of Consumer Goods in 100 Million Yuan"
+    ]
+  ],
+  "row_count": 7,
+  "constituent_series_count": 1,
+  "constituent_series": [
+    {
+      "series_id": "008350880eb14928acc53fe20b295415",
+      "title": "Total Annual Retail Sales of Consumer Goods in 100 Million Yuan",
+      "units": "100 million yuan",
+      "dataset_code": "nbs",
+      "schema_name": "china"
+    }
+  ],
+  "truncated": false
+}
